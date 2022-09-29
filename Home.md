@@ -16,6 +16,7 @@ Works well for data grouped by subjects, using within-subject quantiles.
 
 E.g.
 `conditionalPlot( randn(400,20,2), randn(400,20,2) )`
+
 plots 2 lines, each representing the mean of 20 "individual subject" lines.
 The lines are created by binning y according to quantiles of x, 
 with the lowest 20% of x values giving the first bin, etc.
